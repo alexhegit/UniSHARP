@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+UniK3D/
+3dgeer/
+*.egg-info/
+dist/
+build/
+*.so
+*.whl
